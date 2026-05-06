@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2024 Rally Map</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #0d0f14;
+  color: #e8e4da;
+  font-family: 'Georgia', serif;
+  min-height: 100vh;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #2a2d35;
+  padding-bottom: 1rem;
+}
+
+h1 {
+  font-size: 1.4rem;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c8c0b0;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  color: #555;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+#map-container {
+  position: relative;
+  background: #10131a;
+  border: 1px solid #1e2128;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#map-svg { width: 100%; display: block; }
+
+.state-path {
+  fill: #161a24;
+  stroke: #2a2f3d;
+  stroke-width: 0.5;
+}
+
+#controls {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: center;
+}
+
+#slider-wrap { display: flex; flex-direction: column; gap: 0.5rem; min-width: 0; overflow: hidden; }
+
+#slider-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+#date-display {
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+  color: #e8e4da;
+}
+
+#range-label {
+  font-size: 0.75rem;
+  color: #555;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+#tick-track {
+  position: relative;
+  height: 16px;
+  margin-top: 2px;
+  overflow: visible;
+}
+
+.tick {
+  position: absolute;
+  font-size: 0.7rem;
+  color: #444;
+  letter-spacing: 0.03em;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+/* Custom dual-handle range */
+#range-wrap {
+  position: relative;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  margin: 4px 0;
+}
+
+#range-track {
+  position: absolute;
+  left: 0; right: 0;
+  height: 2px;
+  background: #1e2128;
+  border-radius: 1px;
+}
+
+/* The filled bar IS the visual slider — tall rounded pill */
+#range-fill {
+  position: absolute;
+  height: 28px;
+  background: #2a2f3d;
+  border-radius: 6px;
+  border: 1px solid #3a3f4d;
+  pointer-events: none;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.range-handle {
+  position: absolute;
+  width: 28px; height: 36px;
+  top: 50%; transform: translateY(-50%);
+  cursor: ew-resize;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 3;
+  user-select: none;
+}
+
+/* Middle drag handle — sits on the pill, drags whole window */
+#handle-mid {
+  position: absolute;
+  width: 20px; height: 20px;
+  top: 50%; transform: translate(-50%, -50%);
+  cursor: grab;
+  z-index: 4;
+  display: flex; align-items: center; justify-content: center;
+  user-select: none;
+}
+
+#handle-mid:active { cursor: grabbing; }
+
+#handle-mid-inner {
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: #c8c0b0;
+  border: 2px solid #0d0f14;
+  box-shadow: 0 0 0 2px #555;
+  pointer-events: none;
+}
+
+.range-handle-inner {
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: #c8c0b0;
+  border: 2px solid #0d0f14;
+  box-shadow: 0 0 0 1px #555;
+  pointer-events: none;
+  display: none;
+}
+
+
+.handle-arrow {
+  color: #c8c0b0;
+  font-size: 16px;
+  pointer-events: none;
+  line-height: 1;
+  text-shadow: 0 0 6px #0d0f14;
+}
+
+#stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  min-width: 150px;
+  padding: 1rem 1.25rem;
+  background: #10131a;
+  border: 1px solid #1e2128;
+  border-radius: 4px;
+}
+
+.stat-row { display: flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; }
+.stat-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.stat-label { color: #666; flex: 1; }
+.stat-val { color: #c8c0b0; font-variant-numeric: tabular-nums; min-width: 1.5rem; text-align: right; }
+
+#tooltip {
+  position: fixed;
+  background: #0d0f14;
+  border: 1px solid #2a2d35;
+  border-radius: 3px;
+  padding: 10px 14px;
+  font-size: 0.8rem;
+  pointer-events: none;
+  display: none;
+  z-index: 100;
+  max-width: 240px;
+  line-height: 1.7;
+  color: #c8c0b0;
+}
+
+#tooltip strong {
+  display: block;
+  color: #e8e4da;
+  font-size: 0.85rem;
+  margin-bottom: 3px;
+}
+
+#legend {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.leg {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.leg-circle { border-radius: 50%; opacity: 0.85; flex-shrink: 0; }
+
+#attribution {
+  margin-top: 1.5rem;
+  text-align: right;
+  font-size: 0.72rem;
+  color: #555;
+  letter-spacing: 0.02em;
+  line-height: 1.8;
+}
+
+#attribution p { margin: 0; }
+
+#attribution a {
+  color: #778;
+  text-decoration: none;
+  border-bottom: 1px solid #2a2d3a;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+#attribution a:hover { color: #aaa; border-color: #555; }
+
+.attr-sep { margin: 0 0.4rem; color: #2a2d35; }
+
+#error-msg {
+  color: #c07070;
+  font-size: 0.85rem;
+  margin-top: 1.5rem;
+  background: #1a1010;
+  border: 1px solid #3a2020;
+  border-radius: 4px;
+  padding: 1rem 1.25rem;
+  line-height: 1.6;
+  display: none;
+}
+
+#error-msg code {
+  font-family: monospace;
+  font-size: 0.8rem;
+  background: #2a1a1a;
+  padding: 0 4px;
+  border-radius: 2px;
+}
+
+#filter-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 150px;
+  padding: 1rem 1.25rem;
+  background: #10131a;
+  border: 1px solid #1e2128;
+  border-radius: 4px;
+}
+
+#filter-panel .panel-title {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #444;
+  margin-bottom: 0.25rem;
+}
+
+.filter-opt {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+
+.filter-bubble {
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid #3a3d45;
+  background: transparent;
+  flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.filter-bubble::after {
+  content: '';
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: transparent;
+  transition: background 0.15s;
+}
+
+.filter-opt.checked .filter-bubble {
+  border-color: #c8c0b0;
+}
+
+.filter-opt.checked .filter-bubble::after {
+  background: #c8c0b0;
+}
+
+.filter-opt.all-opt.checked .filter-bubble {
+  border-color: #c8c0b0;
+  background: #c8c0b020;
+}
+
+.filter-label {
+  font-size: 0.8rem;
+  color: #888;
+  transition: color 0.15s;
+}
+
+.filter-opt.checked .filter-label { color: #c8c0b0; }
+
+.filter-sep {
+  height: 1px;
+  background: #1e2128;
+  margin: 0.2rem 0;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Campaign Rally Map</h1>
+</header>
+
+<div id="map-container">
+  <svg id="map-svg" viewBox="0 0 960 560"></svg>
+</div>
+
+<div id="controls">
+  <div id="slider-wrap">
+    <div id="slider-label">
+      <span id="date-display">Loading…</span>
+    </div>
+    <div id="range-wrap">
+      <div id="range-track"></div>
+      <div id="range-fill"></div>
+      <div class="range-handle" id="handle-start">
+        <span class="handle-arrow">◀</span>
+      </div>
+      <div id="handle-mid"><div id="handle-mid-inner"></div></div>
+      <div class="range-handle" id="handle-end">
+        <span class="handle-arrow">▶</span>
+      </div>
+    </div>
+    <div id="tick-track"></div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:0.75rem;">
+    <div id="stats">
+      <div class="stat-row">
+        <div class="stat-dot" style="background:#c0504a;"></div>
+        <span class="stat-label">Republican</span>
+        <span class="stat-val" id="rep-count">—</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat-dot" style="background:#4a80c0;"></div>
+        <span class="stat-label">Democrat</span>
+        <span class="stat-val" id="dem-count">—</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat-dot" style="background:#555;"></div>
+        <span class="stat-label">Total shown</span>
+        <span class="stat-val" id="total-count">—</span>
+      </div>
+    </div>
+    <div id="filter-panel">
+      <div class="panel-title">Event type</div>
+      <div class="filter-opt all-opt" data-type="all">
+        <div class="filter-bubble"></div>
+        <span class="filter-label">All</span>
+      </div>
+      <div class="filter-sep"></div>
+      <div class="filter-opt checked" data-type="rally">
+        <div class="filter-bubble"></div>
+        <span class="filter-label">Rally</span>
+      </div>
+      <div class="filter-opt" data-type="speech">
+        <div class="filter-bubble"></div>
+        <span class="filter-label">Speech</span>
+      </div>
+      <div class="filter-opt" data-type="roundtable">
+        <div class="filter-bubble"></div>
+        <span class="filter-label">Roundtable</span>
+      </div>
+      <div class="filter-opt" data-type="town hall">
+        <div class="filter-bubble"></div>
+        <span class="filter-label">Town hall</span>
+      </div>
+      <div class="filter-opt" data-type="other">
+        <div class="filter-bubble"></div>
+        <span class="filter-label">Other</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="legend">
+  <div class="leg">
+    <div class="leg-circle" style="width:12px;height:12px;background:#c0504a;"></div>
+    Trump / Vance rally
+  </div>
+  <div class="leg">
+    <div class="leg-circle" style="width:12px;height:12px;background:#4a80c0;"></div>
+    Harris / Walz rally
+  </div>
+  <div class="leg" style="gap:0.5rem;">
+    <div class="leg-circle" style="width:7px;height:7px;background:#888;"></div>
+    <div class="leg-circle" style="width:11px;height:11px;background:#888;"></div>
+    <div class="leg-circle" style="width:16px;height:16px;background:#888;"></div>
+    Size = number of rallies
+  </div>
+</div>
+
+<div id="attribution">
+  <p>Rally data for 2024 from <a href="https://fairvote.org/presidential-campaign-events-in-2024/" target="_blank">FairVote</a>.</p>
+  <p>Rally data for 2020 from <a href="https://docs.google.com/spreadsheets/d/1oR_x3wGpFi1wO2V0BNMV529s_V-AgGH7tKd66DD7rrM/edit?gid=2025398596#gid=2025398596" target="_blank">this Google Sheet</a>.</p>
+  <p>Rally data for 2016 from <a href="https://docs.google.com/spreadsheets/d/14Lxw0vc4YBUwQ8cZouyewZvOGg6PyzS2mArWNe3iJcY/edit?gid=0#gid=0" target="_blank">this Google Sheet</a>.</p>
+  <p>Cities data from <a href="https://simplemaps.com/data/us-cities" target="_blank">SimpleMaps</a>.</p>
+</div>
+
+<div id="error-msg"></div>
+<div id="tooltip"></div>
+
+<script>
+// ── City coordinates — loaded from uscities.csv ──────────────────────────────
+// Keys: "city_ascii_lower,state_name_lower" → [lat, lng]
+// Populated by loadCities() before boot() continues.
+let CITIES = {};
+
+async function loadCities() {
+  const resp = await fetch("uscities.csv");
+  if (!resp.ok) throw new Error("HTTP " + resp.status);
+  const text = await resp.text();
+  const lines = text.trim().split("\n");
+  // Parse header to find column indices
+  function splitCSVLine(line) {
+    const fields = []; let cur = "", inQ = false;
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      if (ch === '"') { inQ = !inQ; }
+      else if (ch === ',' && !inQ) { fields.push(cur); cur = ""; }
+      else { cur += ch; }
+    }
+    fields.push(cur);
+    return fields.map(f => f.replace(/^"|"$/g, ""));
+  }
+  const headers = splitCSVLine(lines[0]).map(h => h.toLowerCase());
+  const ci = {
+    city:  headers.indexOf("city_ascii"),
+    state: headers.indexOf("state_name"),
+    lat:   headers.indexOf("lat"),
+    lng:   headers.indexOf("lng"),
+  };
+  for (let i = 1; i < lines.length; i++) {
+    if (!lines[i].trim()) continue;
+    const f = splitCSVLine(lines[i]);
+    const key = f[ci.city].toLowerCase() + "," + f[ci.state].toLowerCase();
+    // Keep first occurrence (highest population — uscities is sorted descending)
+    if (!CITIES[key]) CITIES[key] = [parseFloat(f[ci.lat]), parseFloat(f[ci.lng])];
+  }
+}
+
+function getCoords(city, state) {
+  const key = city.trim().toLowerCase() + "," + state.trim().toLowerCase();
+  if (CITIES[key]) return CITIES[key];
+  // Fallback: match on city name alone within state prefix
+  const sl = "," + state.trim().toLowerCase();
+  const cl = city.trim().toLowerCase();
+  for (const k in CITIES) {
+    if (k.endsWith(sl) && k.startsWith(cl)) return CITIES[k];
+  }
+  return null;
+}
+
+function isRepublican(c) { const l = c.toLowerCase(); return l.includes("trump") || l.includes("vance") || l.includes("pence");}
+function isDemocrat(c)   { const l = c.toLowerCase(); return l.includes("harris") || l.includes("walz") || l.includes("biden") || l.includes("kaine") || l.includes("clinton");}
+
+function parseDate(s) {
+  if (!s || !s.trim()) return null;
+  const p = s.trim().split("/");
+  if (p.length !== 3) return null;
+  let year = +p[2];
+  // 2-digit year: 00-49 → 2000-2049, 50-99 → 1950-1999
+  if (year < 100) year += year < 50 ? 2000 : 1900;
+  const month = +p[0], day = +p[1];
+  if (!year || !month || !day) return null;
+  const d = new Date(year, month - 1, day);
+  return isNaN(d.getTime()) ? null : d;
+}
+
+const KNOWN_TYPES = ["rally", "speech", "roundtable", "town hall"];
+
+function classifyEventType(raw) {
+  const lower = raw.toLowerCase();
+  const found = KNOWN_TYPES.filter(t => lower.includes(t));
+  return found.length ? found : ["other"];
+}
+
+function parseCSV(text) {
+  // Full RFC-4180 tokenizer: handles quoted multiline fields (e.g. the
+  // "Event type\n(speech, rally...)" column header in the rally CSV).
+  const raw = text.replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+  const sep = (raw.indexOf("\t") !== -1 && raw.indexOf("\t") < raw.indexOf("\n")) ? "\t" : ",";
+
+  function tokenizeAll(src) {
+    const rows = [[]]; let cur = "", inQ = false;
+    for (let i = 0; i < src.length; i++) {
+      const ch = src[i];
+      if (ch === '"') {
+        if (inQ && src[i+1] === '"') { cur += '"'; i++; }
+        else inQ = !inQ;
+      } else if (ch === sep && !inQ) {
+        rows[rows.length-1].push(cur.trim()); cur = "";
+      } else if (ch === "\n" && !inQ) {
+        rows[rows.length-1].push(cur.trim()); cur = "";
+        rows.push([]);
+      } else {
+        cur += ch;
+      }
+    }
+    rows[rows.length-1].push(cur.trim());
+    return rows.filter(r => r.some(f => f !== ""));
+  }
+
+  const rows = tokenizeAll(raw);
+  if (rows.length < 2) return [];
+
+  // Collapse any embedded newlines in headers to spaces before matching
+  const headers = rows[0].map(h => h.replace(/\s+/g, " ").toLowerCase());
+  const col = (...names) => {
+    for (const n of names) {
+      const i = headers.findIndex(h => h.includes(n));
+      if (i >= 0) return i;
+    }
+    return -1;
+  };
+  const ci = {
+    date:  col("date"),
+    state: col("state"),
+    city:  col("city"),
+    cand:  col("candidate"),
+    type:  col("event type"),
+  };
+
+  const events = [];
+  for (let i = 1; i < rows.length; i++) {
+    const f = rows[i];
+    events.push({
+      date:       ci.date  >= 0 ? parseDate(f[ci.date])              : null,
+      state:      ci.state >= 0 ? f[ci.state]                        : "",
+      city:       ci.city  >= 0 ? f[ci.city]                         : "",
+      candidates: ci.cand  >= 0 ? f[ci.cand]                         : "",
+      eventTypes: classifyEventType(ci.type >= 0 ? f[ci.type] : ""),
+    });
+  }
+  return events;
+}
+
+// ── State ────────────────────────────────────────────────────────────────────
+let allEvents = [], minDate, maxDate, projection, path;
+let selectedTypes = new Set(["rally"]);
+let currentWindowStart = null;
+let currentWindowDays = 30;
+
+function setupFilterPanel() {
+  const opts = document.querySelectorAll(".filter-opt");
+  const allOpt = document.querySelector(".filter-opt.all-opt");
+  const typeOpts = document.querySelectorAll(".filter-opt:not(.all-opt)");
+
+  function syncAllState() {
+    const allChecked = [...typeOpts].every(o => o.classList.contains("checked"));
+    if (allChecked) allOpt.classList.add("checked");
+    else allOpt.classList.remove("checked");
+  }
+
+  allOpt.addEventListener("click", () => {
+    const willCheck = !allOpt.classList.contains("checked");
+    typeOpts.forEach(o => {
+      if (willCheck) o.classList.add("checked"); else o.classList.remove("checked");
+    });
+    if (willCheck) allOpt.classList.add("checked"); else allOpt.classList.remove("checked");
+    rebuildSelected();
+  });
+
+  typeOpts.forEach(opt => {
+    opt.addEventListener("click", () => {
+      opt.classList.toggle("checked");
+      syncAllState();
+      rebuildSelected();
+    });
+  });
+
+  function rebuildSelected() {
+    selectedTypes = new Set();
+    typeOpts.forEach(o => {
+      if (o.classList.contains("checked")) selectedTypes.add(o.dataset.type);
+    });
+    if (currentWindowStart) updateDots(currentWindowStart, currentWindowDays);
+  }
+}
+const FMT = d3.timeFormat("%b %-d, %Y");
+const svg = d3.select("#map-svg");
+const tooltip = document.getElementById("tooltip");
+
+function setupProjection() {
+  projection = d3.geoAlbersUsa().scale(1100).translate([487, 300]);
+  path = d3.geoPath().projection(projection);
+}
+
+function drawMap(us) {
+  svg.selectAll("*").remove();
+  svg.append("g").selectAll("path")
+    .data(topojson.feature(us, us.objects.states).features)
+    .join("path").attr("class","state-path").attr("d", path);
+  svg.append("path")
+    .datum(topojson.mesh(us, us.objects.states, (a,b) => a !== b))
+    .attr("fill","none").attr("stroke","#2a2f3d").attr("stroke-width",0.5).attr("d",path);
+}
+
+function updateDots(windowStart, windowDays) {
+  currentWindowStart = windowStart;
+  currentWindowDays = windowDays || 30;
+  const windowEnd = new Date(windowStart); windowEnd.setDate(windowEnd.getDate() + currentWindowDays);
+  document.getElementById("date-display").textContent = FMT(windowStart) + " → " + FMT(windowEnd);
+
+  const inWindow = allEvents.filter(e => e.date && e.date >= windowStart && e.date < windowEnd && e.eventTypes.some(t => selectedTypes.has(t)));
+
+  // Group by city+state+party
+  const groups = {};
+  let repCount = 0, demCount = 0;
+  for (const e of inWindow) {
+    const isRep = isRepublican(e.candidates), isDem = isDemocrat(e.candidates);
+    if (!isRep && !isDem) continue;
+    const party = isRep ? "rep" : "dem";
+    const key = e.city.toLowerCase() + "|" + e.state.toLowerCase() + "|" + party;
+    if (!groups[key]) groups[key] = { city: e.city, state: e.state, party, count: 0, candidates: new Set(), dates: [] };
+    groups[key].count++;
+    groups[key].candidates.add(e.candidates);
+    groups[key].dates.push(e.date);
+    if (isRep) repCount++; else demCount++;
+  }
+
+  document.getElementById("rep-count").textContent = repCount;
+  document.getElementById("dem-count").textContent = demCount;
+  document.getElementById("total-count").textContent = inWindow.length;
+
+  const dots = Object.values(groups);
+  const maxC = dots.length ? Math.max(...dots.map(d => d.count)) : 1;
+  const r = d3.scaleSqrt().domain([1, Math.max(maxC, 2)]).range([7, 22]);
+
+  svg.selectAll(".rally-dot").remove();
+
+  svg.selectAll(".rally-dot").data(dots).join("circle")
+    .attr("class","rally-dot")
+    .each(function(d) {
+      const coords = getCoords(d.city, d.state);
+      if (!coords) { d3.select(this).attr("cx",-999).attr("cy",-999); return; }
+      const proj = projection([coords[1], coords[0]]);
+      d3.select(this).attr("cx", proj ? proj[0] : -999).attr("cy", proj ? proj[1] : -999);
+    })
+    .attr("r", 0)
+    .attr("fill", d => d.party === "rep" ? "#c0504a" : "#4a80c0")
+    .attr("fill-opacity", 0.75)
+    .attr("stroke", d => d.party === "rep" ? "#e07070" : "#70a0e0")
+    .attr("stroke-width", 1).attr("stroke-opacity", 0.5)
+    .style("cursor","pointer")
+    .on("mousemove", (event, d) => {
+      const dateStrs = [...new Set(d.dates.map(FMT))].join(", ");
+      tooltip.style.display = "block";
+      tooltip.style.left = (event.clientX + 14) + "px";
+      tooltip.style.top  = (event.clientY - 10) + "px";
+      tooltip.innerHTML = `<strong>${d.city}, ${d.state}</strong>${[...d.candidates].join(", ")}<br><span style="color:#666;font-size:0.75rem;">${d.count} event${d.count>1?"s":""}&ensp;·&ensp;${dateStrs}</span>`;
+    })
+    .on("mouseleave", () => { tooltip.style.display = "none"; })
+    .transition().duration(280).attr("r", d => r(d.count));
+}
+
+function setupSlider() {
+  const totalDays = Math.round((maxDate - minDate) / 86400000);
+  // windowDays is the width of the view window; startDay is left edge
+  let startDay = 0;
+  let windowDays = Math.min(30, totalDays);
+
+  const wrap = document.getElementById("range-wrap");
+  const fill = document.getElementById("range-fill");
+  const hStart = document.getElementById("handle-start");
+  const hEnd   = document.getElementById("handle-end");
+  const hMid   = document.getElementById("handle-mid");
+
+  function positionHandles() {
+    const W = wrap.offsetWidth;
+    const pxPerDay = W / totalDays;
+    const startPx = startDay * pxPerDay;
+    const endPx   = (startDay + windowDays) * pxPerDay;
+    const midPx   = (startPx + endPx) / 2;
+    hStart.style.left = (startPx - 14) + "px";
+    hEnd.style.left   = (endPx   - 14) + "px";
+    hMid.style.left   = midPx + "px";
+    fill.style.left   = startPx + "px";
+    fill.style.width  = (endPx - startPx) + "px";
+  }
+
+  function emitUpdate() {
+    const d = new Date(minDate);
+    d.setDate(d.getDate() + startDay);
+    updateDots(d, windowDays);
+  }
+
+  function makeDraggable(handle, onDrag) {
+    let startX, startVal;
+    handle.addEventListener("mousedown", e => {
+      e.preventDefault();
+      startX = e.clientX;
+      startVal = onDrag.getVal();
+      const W = wrap.offsetWidth;
+      const pxPerDay = W / totalDays;
+      function move(e) {
+        const dx = e.clientX - startX;
+        const delta = Math.round(dx / pxPerDay);
+        onDrag.setVal(startVal + delta);
+        positionHandles();
+        emitUpdate();
+      }
+      function up() {
+        document.removeEventListener("mousemove", move);
+        document.removeEventListener("mouseup", up);
+      }
+      document.addEventListener("mousemove", move);
+      document.addEventListener("mouseup", up);
+    });
+    // touch
+    handle.addEventListener("touchstart", e => {
+      e.preventDefault();
+      startX = e.touches[0].clientX;
+      startVal = onDrag.getVal();
+      const W = wrap.offsetWidth;
+      const pxPerDay = W / totalDays;
+      function move(e) {
+        const dx = e.touches[0].clientX - startX;
+        const delta = Math.round(dx / pxPerDay);
+        onDrag.setVal(startVal + delta);
+        positionHandles();
+        emitUpdate();
+      }
+      function up() {
+        handle.removeEventListener("touchmove", move);
+        handle.removeEventListener("touchend", up);
+      }
+      handle.addEventListener("touchmove", move);
+      handle.addEventListener("touchend", up);
+    }, {passive:false});
+  }
+
+  const MIN_WINDOW = 1;
+  makeDraggable(hStart, {
+    getVal: () => startDay,
+    setVal: v => {
+      v = Math.max(0, Math.min(v, startDay + windowDays - MIN_WINDOW));
+      windowDays = (startDay + windowDays) - v;
+      startDay = v;
+    }
+  });
+  makeDraggable(hEnd, {
+    getVal: () => startDay + windowDays,
+    setVal: v => {
+      v = Math.max(startDay + MIN_WINDOW, Math.min(v, totalDays));
+      windowDays = v - startDay;
+    }
+  });
+  // Mid dot — drags whole window (fixed width)
+  makeDraggable(hMid, {
+    getVal: () => startDay,
+    setVal: v => {
+      v = Math.max(0, Math.min(v, totalDays - windowDays));
+      startDay = v;
+    }
+  });
+
+  // Build decade ticks, absolutely positioned across the track width
+  const tickTrack = document.getElementById("tick-track");
+  tickTrack.innerHTML = "";
+  const startYear = minDate.getFullYear();
+  const endYear   = maxDate.getFullYear();
+  // Snap to nearest decade boundaries within range
+  const firstDecade = Math.ceil(startYear / 10) * 10;
+  for (let yr = firstDecade; yr <= endYear; yr += 10) {
+    const decadeStart = new Date(yr, 0, 1);
+    const dayOffset = Math.round((decadeStart - minDate) / 86400000);
+    if (dayOffset < 0 || dayOffset > totalDays) continue;
+    const pct = (dayOffset / totalDays) * 100;
+    const span = document.createElement("span");
+    span.className = "tick";
+    span.textContent = yr;
+    span.style.left = pct + "%";
+    tickTrack.appendChild(span);
+  }
+  // Always label the start year if not already a decade
+  if (startYear % 10 !== 0) {
+    const span = document.createElement("span");
+    span.className = "tick";
+    span.textContent = startYear;
+    span.style.left = "0%";
+    span.style.transform = "translateX(0)";
+    tickTrack.appendChild(span);
+  }
+  // Always label the end year
+  const spanEnd = document.createElement("span");
+  spanEnd.className = "tick";
+  spanEnd.textContent = endYear;
+  spanEnd.style.left = "100%";
+  spanEnd.style.transform = "translateX(-100%)";
+  tickTrack.appendChild(spanEnd);
+
+  // Reposition on resize
+  window.addEventListener("resize", () => { positionHandles(); });
+  // Wait for layout to settle before first render
+  requestAnimationFrame(() => {
+    positionHandles();
+    setupFilterPanel();
+    emitUpdate();
+  });
+}
+
+function showError(msg) {
+  const el = document.getElementById("error-msg");
+  el.style.display = "block"; el.innerHTML = msg;
+}
+
+async function boot() {
+  setupProjection();
+  let us;
+  try {
+    const r = await fetch("https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json");
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    us = await r.json();
+  } catch(e) {
+    showError("Could not load US map tiles. Check your internet connection.<br>Error: " + e.message); return;
+  }
+  drawMap(us);
+
+  try {
+    await loadCities();
+  } catch(e) {
+    showError(`Could not load <code>uscities.csv</code>. Make sure it is in the <strong>same folder</strong> as <code>rally_map.html</code>.<br><br>Error: ${e.message}`);
+    return;
+  }
+
+  let text;
+  try {
+    const r = await fetch("rallies_2024.csv");
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    text = await r.text();
+  } catch(e) {
+    showError(
+      `Could not load <code>rallies_2024.csv</code>.<br><br>` +
+      `Make sure the file is in the <strong>same folder</strong> as <code>rally_map.html</code> and that you're ` +
+      `serving the folder over HTTP, e.g.:<br><br>` +
+      `<code>cd /path/to/folder && python3 -m http.server 8000</code><br><br>` +
+      `Then open <code>http://localhost:8000/rally_map.html</code> in your browser.<br><br>` +
+      `(Opening the HTML file directly with <code>file://</code> blocks CSV fetching due to browser security.)<br><br>` +
+      `Error: ${e.message}`
+    ); return;
+  }
+
+  allEvents = parseCSV(text);
+  const dated = allEvents.filter(e => e.date);
+  if (!dated.length) {
+    showError("No events with parseable dates found. Expected format: <code>8/23/2024</code>"); return;
+  }
+  minDate = d3.timeDay.floor(d3.min(dated, e => e.date));
+  maxDate = d3.timeDay.floor(d3.max(dated, e => e.date));
+  setupSlider();
+}
+
+boot();
+</script>
+</body>
+</html>

@@ -1,0 +1,875 @@
+Date,State,City,Candidate(s) involved,"Event type
+(speech, rally, roundtable, town hall)"
+8/23/24,Arizona,Glendale,Trump,Rally
+8/23/24,Nevada,Las Vegas,Trump,Speech
+8/26/24,Michigan,Detroit,Trump,Speech
+8/27/24,Michigan,Grand Rapids,Vance,Rally
+8/28/24,Georgia,Hinesville,Harris / Walz,Speech
+8/28/24,Georgia,Savannah,Harris / Walz,Other
+8/28/24,Pennsylvania,Erie,Vance,Speech
+8/28/24,Wisconsin,De Pere,Vance,Speech
+8/29/24,Georgia,Savannah,Harris,Rally
+8/29/24,Georgia,Savannah,Harris / Walz,Other
+8/29/24,Michigan,Potterville,Trump,Speech
+8/29/24,Wisconsin,La Crosse,Trump,Town Hall
+8/29/24,North Carolina,Raleigh,Walz,Other
+8/30/24,Pennsylvania,Johnstown,Trump,Rally
+9/2/24,Pennsylvania,Pittsburgh,Harris,Rally
+9/2/24,Wisconsin,Milwaukee,Walz,Union event
+9/4/24,New Hampshire,North Hampton,Harris,Speech
+9/4/24,Pennsylvania,Erie,Walz,Rally
+9/4/24,Pennsylvania,Lancaster,Walz,Speech
+9/5/24,Pennsylvania,Harrisburg,Trump,Town Hall
+9/7/24,Pennsylvania,Pittsburgh,Harris,Speech
+9/7/24,Wisconsin,Mosinee,Trump,Rally
+9/10/24,Arizona,Mesa,Walz,Speech
+9/12/24,North Carolina,Charlotte,Harris,Rally
+9/12/24,North Carolina,Greensboro,Harris,Rally
+9/12/24,Arizona,Tucson,Trump,Speech
+9/12/24,Michigan,East Lansing,Walz,Speech
+9/12/24,Michigan,Grand Rapids,Walz,Rally
+9/12/24,Wisconsin,Milwaukee,Walz,Rally
+9/13/24,Pennsylvania,"Wilkes-Barre, PA",Harris,Rally
+9/13/24,Nevada,Las Vegas,Trump,Rally
+9/13/24,Michigan,East Lansing,Walz,Speech
+9/14/24,Wisconsin,Superior,Walz,Speech
+9/17/24,Michigan,Flint,Trump,Town Hall
+9/17/24,Michigan,Sparta,Vance,Speech
+9/17/24,Wisconsin,Eau Claire,Vance,Speech
+9/17/24,Georgia,Atlanta,Walz,Other
+9/17/24,Georgia,Atlanta,Walz,Other
+9/17/24,Georgia,Macon,Walz,Other
+9/17/24,North Carolina,Asheville,Walz,Rally
+9/18/24,New York,Uniondale,Trump,Rally
+9/20/24,Georgia,Atlanta,Harris,Rally
+9/20/24,Wisconsin,Madison,Harris,Rally
+9/21/24,North Carolina,Wilmington,Trump,Rally
+9/21/24,Pennsylvania,Leesport,Vance,Rally
+9/21/24,Pennsylvania,Allentown,Walz,Rally
+9/21/24,Pennsylvania,Bethlehem,Walz,Rally
+9/22/24,Pennsylvania,Hershey,Vance,Town Hall
+9/23/24,Pennsylvania,Indiana,Trump,Rally
+9/23/24,North Carolina,Charlotte,Vance,Speech
+9/23/24,North Carolina,Charlotte,Vance,Speech
+9/24/24,Georgia,Savannah,Trump,Speech
+9/25/24,North Carolina,Mint Hill,Trump,Speech
+9/25/24,Michigan,Traverse City,Vance,Speech
+9/26/24,Georgia,Flowery Branch,Vance,Rally
+9/26/24,Georgia,Macon,Vance,Speech
+9/27/24,Arizona,Douglas,Harris,Speech
+9/27/24,Michigan,Walker,Trump,Speech
+9/27/24,Michigan,Warren,Trump,Town Hall
+9/28/24,Alabama,Tuscaloosa,Trump,Other
+9/28/24,Wisconsin,Prairie du Chien,Trump,Speech
+9/28/24,North Carolina,Raleigh,Vance,Speech
+9/28/24,Pennsylvania,Monroeville,Vance,Town Hall
+9/28/24,Michigan,Ann Arbor,Walz,Other
+9/29/24,Nevada,Las Vegas,Harris,Rally
+9/29/24,Pennsylvania,Erie,Trump,Rally
+9/30/24,Georgia,Valdosta,Trump,Other
+10/1/24,Wisconsin,Waunakee,Trump,Speech
+10/2/24,Michigan,Auburn Hills,Vance,Speech
+10/2/24,Michigan,Marne,Vance,Speech
+10/2/24,Pennsylvania,Harrisburg,Walz,Speech
+10/2/24,Pennsylvania,Reading,Walz,Other
+10/2/24,Pennsylvania,York,Walz,Speech
+10/3/24,Wisconsin,Ripon,Harris,Rally
+10/3/24,North Carolina,Fayetteville,Trump,Town Hall
+10/4/24,Michigan,Flint,Harris,Rally
+10/4/24,Pennsylvania,Butler,Trump,Rally
+10/4/24,Georgia,Lindale,Vance,Speech
+10/5/24,North Carolina,Charlotte,Harris,Other
+10/5/24,Michigan,Saginaw,Trump,Rally
+10/6/24,Wisconsin,Juneau,Trump,Rally
+10/8/24,Michigan,Detroit,Vance,Rally
+10/8/24,Nevada,Reno,Walz,Other
+10/9/24,Pennsylvania,Reading,Trump,Rally
+10/9/24,Pennsylvania,Scranton,Trump,Speech
+10/9/24,Arizona,Mesa,Vance,Town Hall
+10/9/24,Arizona,Tucson,Vance,Rally
+10/9/24,Arizona,Chandler,Walz,Speech
+10/9/24,Arizona,Tucson,Walz,Speech
+10/10/24,Arizona,Phoenix,Harris,Rally
+10/10/24,North Carolina,Greensboro,Vance,Town Hall
+10/11/24,Arizona,Scottsdale,Harris,Speech
+10/11/24,Colorado,Aurora,Trump,Speech
+10/11/24,Nevada,Reno,Trump,Rally
+10/11/24,Michigan,Warren,Walz,Speech
+10/11/24,Minnesota,Mankato,Walz,Other
+10/12/24,North Carolina,Raleigh,Harris,Speech
+10/12/24,California,Coachella,Trump,Rally
+10/12/24,Nevada,Las Vegas,Trump,Town Hall
+10/12/24,Pennsylvania,Johnstown,Vance,Speech
+10/12/24,Pennsylvania,Reading,Vance,Town Hall
+10/12/24,Minnesota,Sleepy Eye,Walz,Other
+10/13/24,North Carolina,Greenville,Harris,Rally
+10/13/24,Arizona,Prescott Valley,Trump,Rally
+10/13/24,North Carolina,Concord,Vance,Other
+10/14/24,Pennsylvania,Erie,Harris,Rally
+10/14/24,Pennsylvania,Oaks,Trump,Town Hall
+10/14/24,Minnesota,Minneapolis,Vance,Speech
+10/15/24,Michigan,Detroit,Harris,Town Hall
+10/15/24,Georgia,Atlanta,Trump,Speech
+10/15/24,Pennsylvania,Lafayette Hill,Vance,Town Hall
+10/15/24,Pennsylvania,Pittsburgh,Walz,Rally
+10/15/24,Pennsylvania,Valencia,Walz,Other
+10/15/24,Pennsylvania,Volant,Walz,Speech
+10/16/24,Pennsylvania,Washinton Crossing,Harris,Speech
+10/16/24,North Carolina,Wilmington,Vance,Rally
+10/16/24,Pennsylvania,Williamsport,Vance,Rally
+10/16/24,Wisconsin,Eau Claire,Walz,Other
+10/16/24,Wisconsin,Green Bay,Walz,Speech
+10/16/24,Wisconsin,Green Bay,Walz,Other
+10/17/24,Wisconsin,Green Bay,Harris,Speech
+10/17/24,Wisconsin,La Crosse,Harris,Speech
+10/17/24,Wisconsin,Milwaukee,Harris,Other
+10/17/24,Pennsylvania,Pittsburgh,Vance,Speech
+10/17/24,North Carolina,Durham,Walz,Speech
+10/17/24,North Carolina,Winston-Salem,Walz,Speech
+10/18/24,Michigan,Detroit,Harris,Local stop
+10/18/24,Michigan,Grand Rapids,Harris,Rally
+10/18/24,Michigan,Lansing,Harris,Speech
+10/18/24,Michigan,Waterford,Harris,Rally
+10/18/24,Michigan,Auburn Hills,Trump,Other
+10/18/24,Michigan,Detroit,Trump,Rally
+10/19/24,Michigan,Detroit,Harris,Rally
+10/19/24,Pennsylvania,Latrobe,Trump,Rally
+10/19/24,Nebraska,Omaha,Walz,Rally
+10/20/24,Georgia,Atlanta,Harris,Rally
+10/20/24,Georgia,Jonesboro,Harris,Other
+10/20/24,Pennsylvania,Bucks County,Trump,Other
+10/20/24,Pennsylvania,Lancaster,Trump,Town Hall
+10/20/24,Pennsylvania,Pittsburgh,Trump,Other
+10/20/24,Wisconsin,Waukesha,Vance,Speech
+10/21/24,Michigan,Oakland County,Harris,Town Hall
+10/21/24,Pennsylvania,Malvern,Harris,Town Hall
+10/21/24,Wisconsin,Brookfield,Harris,Town Hall
+10/21/24,North Carolina,Asheville,Trump,Other
+10/21/24,North Carolina,Concord,Trump,Speech
+10/21/24,North Carolina,Greenville,Trump,Rally
+10/22/24,North Carolina,Greensboro,Trump,Rally
+10/22/24,Arizona,Peoria,Vance,Speech
+10/22/24,Arizona,Tucson,Vance,Rally
+10/22/24,Wisconsin,Madison,Walz,Rally
+10/22/24,Wisconsin,Racine,Walz,
+10/23/24,Pennsylvania,Chester,Harris,Town Hall
+10/23/24,Georgia,Duluth,Trump,Rally
+10/23/24,Georgia,Zebulon,Trump,Town Hall
+10/23/24,Nevada,Las Vegas,Vance,Rally
+10/23/24,Nevada,Reno,Vance,Speech
+10/23/24,Kentucky,Louisville,Walz,Speech
+10/24/24,Georgia,DeKalb County,Harris,Rally
+10/24/24,Nevada,Las Vegas,Trump,Rally
+10/24/24,Arizona,Tempe,Trump,Rally
+10/24/24,Michigan,Waterford,Vance,Speech
+10/24/24,North Carolina,Durham,Walz,Speech
+10/24/24,North Carolina,Greenville,Walz,Speech
+10/24/24,North Carolina,Wilmington,Walz,Speech
+10/25/24,Texas,Houston,Harris,Rally
+10/25/24,Michigan,Traverse City,Trump,Rally
+10/25/24,North Carolina,Monroe,Vance,Town Hall
+10/25/24,North Carolina,Raeford,Vance,Speech
+10/25/24,Pennsylvania,Philadelphia,Walz,Speech
+10/25/24,Pennsylvania,Scranton,Walz,Rally
+10/26/24,Michigan,Kalamazoo,Harris,Rally
+10/26/24,Michigan,Novi,Trump,Speech
+10/26/24,Pennsylvania,State College,Trump,Rally
+10/26/24,Georgia,Atlanta,Vance,Rally
+10/26/24,Pennsylvania,Erie,Vance,Speech
+10/26/24,Pennsylvania,Harrisburg,Vance,Town Hall
+10/26/24,Arizona,Window Rock,Walz,Speech
+10/27/24,Pennsylvania,Philadelphia,Harris,Speech
+10/27/24,Pennsylvania,Philadelphia,Harris,Other
+10/27/24,Pennsylvania,Philadelphia,Harris,Other
+10/27/24,Pennsylvania,Philadelphia,Harris,Other
+10/27/24,Pennsylvania,Philadelphia,Harris,Other
+10/27/24,Pennsylvania,Philadelphia,Harris,Other
+10/27/24,New York,New York,Trump,Rally
+10/27/24,Nevada,Las Vegas,Walz,Speech
+10/28/24,Michigan,Ann Arbor,Harris and Walz,Rally
+10/28/24,Georgia,Atlanta,Trump,Rally
+10/28/24,Wisconsin,Racine,Vance,Speech
+10/28/24,Wisconsin,Wausau,Vance,Speech
+10/28/24,Wisconsin,Manitowoc,Walz,Speech
+10/28/24,Wisconsin,Waukesha,Walz,Speech
+10/29/24,District of Columbia,Washington,Harris,Rally
+10/29/24,Pennsylvania,Drexel Hill,Trump,Town Hall
+10/29/24,Pennsylvania,Allentown,Trump,Rally
+10/29/24,Michigan,Holland,Vance,Rally
+10/29/24,Michigan,Saginaw,Vance,Speech
+10/29/24,Georgia,Savannah,Walz,Rally
+10/29/24,Georgia,Columbus,Walz,Rally
+10/30/24,North Carolina,Raleigh,Harris,Rally
+10/30/24,Pennsylvania,Harrisburg,Harris,Rally
+10/30/24,Wisconsin,Madison,Harris,Rally
+10/30/24,North Carolina,Rocky Mount,Trump,Rally
+10/30/24,Wisconsin,Green Bay,Trump,Rally
+10/30/24,Pennsylvania,Bedford,Vance,Town Hall
+10/30/24,North Carolina,Greensboro,Walz,Speech
+10/30/24,North Carolina,Charlotte,Walz,Speech
+10/30/24,North Carolina,Asheville,Walz,Speech
+10/31/24,Arizona,Phoenix,Harris,Rally
+10/31/24,Nevada,Las Vegas,Harris,Rally
+10/31/24,Nevada,Reno,Harris,Rally
+10/31/24,Nevada,Henderson,Trump,Rally
+10/31/24,New Mexico,Albuquerque,Trump,Rally
+10/31/24,Nevada,Henderson,Trump,Rally
+10/31/24,Arizona,Glendale,Trump,Rally
+11/1/24,Wisconsin,Janesville,Harris,Rally
+11/1/24,Wisconsin,Appleton,Harris,Speech
+11/1/24,Wisconsin,Milwaukee,Harris,Rally
+11/1/24,Wisconsin,Milwaukee,Trump,Rally
+11/1/24,Michigan,Warren,Trump,Rally
+11/1/24,Michigan,Portage,Vance,Speech
+11/1/24,North Carolina,Selma,Vance,Rally
+11/1/24,Michigan,Detroit,Walz,Rally
+11/1/24,Michigan,Flint,Walz,Rally
+11/1/24,Michigan,Traverse City,Walz,Rally
+11/2/24,North Carolina,Charlotte,Harris,Rally
+11/2/24,Georgia,Atlanta,Harris,Rally
+11/2/24,Virginia,Salem,Trump,Rally
+11/2/24,North Carolina,Gastonia,Trump,Speech
+11/2/24,North Carolina,Greensboro,Trump,Rally
+11/2/24,Arizona,Scottsdale,Vance,Rally
+11/2/24,Nevada,Las Vegas,Vance,Speech
+11/2/24,Arizona,Flagstaff,Walz,Speech
+11/2/24,Arizona,Tucson,Walz,Speech
+11/3/24,Michigan,Detroit,Harris,Other
+11/3/24,Michigan,Pontiac,Harris,Speech
+11/3/24,Michigan,East Lansing,Harris,Speech
+11/3/24,North Carolina,Kinston,Trump,Rally
+11/3/24,Pennsylvania,Lititz,Trump,Rally
+11/3/24,Georgia,Macon,Trump,Rally
+11/3/24,New Hampshire,Derry,Vance,Rally
+11/3/24,North Carolina,Sanford,Vance,Speech
+11/3/24,Wisconsin,La Crosse,Vance,Speech
+11/3/24,Wisconsin,Milwaukee,Walz,Rally
+11/3/24,Michigan,Detroit,Walz,Rally
+11/3/24,North Carolina,Gastonia,Walz,Speech
+11/3/24,Georgia,Atlanta,Walz,Rally
+11/4/24,Pennsylvania,Scranton,Harris,Speech
+11/4/24,Pennsylvania,Allentown,Harris,Speech
+11/4/24,Pennsylvania,Reading,Harris,Other
+11/4/24,Pennsylvania,Philadelphia,Harris,Rally
+11/4/24,Pennsylvania,Rankin,Harris,Rally
+11/4/24,North Carolina,Raleigh,Trump,Rally
+11/4/24,Pennsylvania,Reading,Trump,Speech
+11/4/24,Pennsylvania,Pittsburgh,Trump,Rally
+11/4/24,Michigan,Grand Rapids,Trump,Rally
+11/4/24,Michigan,Flint,Vance,Rally
+11/4/24,Pennsylvania,Newtown,Vance,Rally
+11/4/24,Georgia,Cobb County,Vance,Rally
+11/4/24,Wisconsin,Stevens Point,Walz,Rally
+11/4/24,Wisconsin,La Crosse,Walz,Speech
+11/4/24,Wisconsin,West Allis,Walz,Rally
+8/31/20,Pennsylvania,Pittsburgh,Biden,Speech
+9/2/20,Minnesota,N/A,Harris,Roundtable
+9/3/20,Wisconsin,Kenosha,Biden,Speech
+9/7/20,Wisconsin,Milwaukee,Harris,Speech
+9/7/20,Wisconsin,Milwaukee,Harris,Roundtable
+9/7/20,Pennsylvania,Harrisburg,Biden,Speech
+9/7/20,Pennsylvania,N/A,Biden,Roundtable
+9/9/20,Michigan,Warren,Biden,Speech
+9/10/20,Florida,Miami,Harris,Roundtable
+9/15/20,Florida,Tampa,Biden,Roundtable
+9/15/20,Florida,Kissimmee,Biden,Speech
+9/15/20,Nevada,Las Vegas,Harris,Roundtable
+9/17/20,Pennsylvania,Scranton,Biden,Town Hall
+9/17/20,Pennsylvania,Philadelphia,Harris,Roundtable
+9/18/20,Minnesota,Duluth,Biden,Speech
+9/18/20,North Carolina,N/A,Harris,Speech
+9/21/20,Wisconsin,Manitowoc,Biden,Speech
+9/22/20,Michigan,Detroit,Harris,Roundtable
+9/22/20,Michigan,Detroit,Harris,Speech
+9/23/20,North Carolina,Raleigh,Biden,Speech
+9/28/20,North Carolina,,Harris,Speech
+9/28/20,North Carolina,Raleigh,Harris,Roundtable
+9/30/20,Ohio,Cleveland,Biden,Speech
+9/30/20,Ohio,Alliance,Biden,Speech
+9/30/20,Pennsylvania,Pittsburgh,Biden,Speech
+9/30/20,Pennsylvania,Greensburg,Biden,Speech
+9/30/20,Pennsylvania,New Alexandria,Biden,Speech
+9/30/20,Pennsylvania,Johnstown,Biden,Speech
+10/2/20,Michigan,Grand Rapids,Biden,Speech
+10/2/20,Nevada,Las Vegas,Harris,Speech
+10/5/20,Florida,Miami,Biden,Town Hall
+10/5/20,Florida,Miami,Biden,Speech
+10/6/20,Pennsylvania,Gettysburg,Biden,Speech
+10/8/20,Arizona,Phoenix,Biden/Harris,Speech
+10/9/20,Nevada,Las Vegas,Biden,Speech
+10/10/20,Pennsylvania,Erie,Biden,Speech
+10/12/20,Ohio,Toledo,Biden,Speech
+10/12/20,Ohio,Cincinnati,Biden,Speech
+10/13/20,Florida,Pembroke Pines,Biden,Speech
+10/13/20,Florida,Miramar,Biden,Speech
+10/15/20,Pennsylvania,Philadelphia,Biden,Town Hall
+10/15/20,North Carolina,N/A,Harris,Speech
+10/16/20,Michigan,Southfield,Biden,Speech
+10/16/20,Michigan,Detroit,Biden,Speech
+10/17/20,North Carolina,Durham,Biden,Speech
+10/19/20,Florida,Orlando,Harris,Speech/Rally
+10/19/20,Florida,Jacksonville,Harris,Speech
+10/20/20,Wisconsin,Milwaukee,Harris,Speech
+10/21/20,North Carolina,Ashville,Harris,Speech
+10/21/20,North Carolina,Charlotte,Harris,Speech
+10/23/20,Georgia,Atlanta,Harris,Speech
+10/24/20,Ohio,Cleveland,Harris,Speech
+10/24/20,Pennsylvania,Bucks County,Biden,Speech/Rally
+10/24/20,Pennsylvania,Dallas,Biden,Speech/Rally
+10/25/20,Michigan,Detroit,Harris,Speech
+10/26/20,Pennsylvania,Chester,Biden,Speech
+10/27/20,Georgia,Warm Springs,Biden,Speech
+10/27/20,Georgia,Atlanta,Biden,Speech/Rally
+10/27/20,Nevada,Reno,Harris,Speech
+10/27/20,Nevada,Las Vegas,Harris,Speech
+10/28/20,Arizona,Tucson,Harris,Speech
+10/28/20,Arizona,Phoenix,Harris,Speech
+10/29/20,Florida,Coconut Creek,Biden,Speech/Rally
+10/29/20,Florida,Tampa,Biden,Speech
+10/30/20,Wisconsin,Milwaukee,Biden,Speech
+10/30/20,Iowa,Des Moines,Biden,Speech
+10/30/20,Minnesota,St Paul,Biden,Speech
+10/30/20,Texas,Forth Worth,Harris,Speech
+10/30/20,Texas,McAllen,Harris,Speech
+10/30/20,Texas,Houston,Harris,Speech
+10/31/20,Michigan,Flint,Biden,Speech/Rally
+10/31/20,Michigan,Detroit,Biden,Speech/Rally
+10/31/20,Florida,Miami,Harris,Speech/Rally
+10/31/20,Florida,Fort Lauderdale,Harris,Speech
+10/31/20,Florida,Lake Worth,Harris,Speech
+11/1/20,Pennsylvania,Philadelphia,Biden,Roundtable
+11/1/20,Pennsylvania,Philadelphia,Biden,Speech
+11/1/20,Georgia,Duluth,Harris,Speech
+11/1/20,North Carolina,Goldsboro,Harris,Speech
+11/1/20,North Carolina,Fayetteville,Harris,Speech
+11/2/20,Pennsylvania,Beaver County,Biden,Speech
+11/2/20,Pennsylvania,Pittsburgh,Biden,Speech/Rally
+11/2/20,Pennsylvania,Pittsburgh,Biden,Roundtable
+11/2/20,Pennsylvania,Pittston,Harris,Speech
+11/2/20,Pennsylvania,Lower Nazareth Township,Harris,Speech
+11/2/20,Pennsylvania,Philadelphia,Harris,Speech/Rally
+11/2/20,Ohio,Cleveland,Biden,Speech
+11/3/20,Pennsylvania,Philadelphia,Biden,Speech
+11/3/20,Pennsylvania,Scranton,Biden,Speech
+11/3/20,Michigan,Detroit,Harris,Speech
+8/28/20,New Hampshire,Londonderry,Trump,Rally/Speech
+8/28/20,Minnesota,Duluth,Pence,Rally/Speech
+8/28/20,Michigan,Traverse City,Pence,Rally/Speech
+9/1/20,Wisconsin,Kenosha,Trump,Speech
+9/1/20,Pennsylvania,Exeter,Pence,Rally/Speech
+9/3/20,Pennsylvania,Latrobe,Trump,Rally/Speech
+9/3/20,North Carolina,Raleigh,Pence,Speech
+9/4/20,North Carolina,N/A,Trump,Speech
+9/7/20,Wisconsin,La Crosse,Pence,Rally/Speech
+9/8/20,North Carolina,Winston-Salem,Trump,Rally/Speech
+9/8/20,Florida,Jupiter,Trump,Speech
+9/9/20,Pennsylvania,Freedom,Pence,Rally/Speech
+9/9/20,Pennsylvania,Export,Pence,Roundtable
+9/10/20,Michigan,Freeland,Trump,Rally/Speech
+9/12/20,Nevada,Minden,Trump,Rally/Speech
+9/13/20,Nevada,Las Vegas,Trump,Roundtable
+9/13/20,Nevada,Las Vegas,Trump,Rally/Speech
+9/14/20,Arizona,Phoenix,Trump,Roundtable
+9/14/20,Wisconsin,Janesville,Pence,Rally/Speech
+9/14/20,Montana,Belgrade,Pence,Rally
+9/16/20,Ohio,Zanesville,Pence,Rally/Speech
+9/17/20,Wisconsin,Mosinee,Trump,Rally/Speech
+9/18/20,Minnesota,Bemidji,Trump,Rally/Speech
+9/18/20,Arizona,Litchfield Park,Pence,Rally/Speech
+9/18/20,Arizona,Phoenix,Pence,Roundtable
+9/19/20,North Carolina,Fayetteville,Trump,Rally/Speech
+9/21/20,Ohio,Swanton,Trump,Rally/Speech
+9/21/20,Ohio,Vandalia,Trump,Speech
+9/22/20,Pennsylvania,Moon Township,Trump,Rally/Speech
+9/22/20,New Hampshire,Gilford,Pence,Rally/Speech
+9/24/20,Wisconsin,Eau Claire,Pence,Rally/Speech
+9/24/20,Minnesota,Minneapolis,Pence,Roundtable
+9/24/20,Florida,Jacksonville,Trump,Rally/Speech
+9/24/20,North Carolina,Charlotte,Trump,Speech
+9/25/20,Virginia,* Newport News,Trump,Rally/Speech
+9/25/20,Georgia,Atlanta,Trump,Speech
+9/25/20,Florida,Doral,Trump,Roundtable
+9/26/20,Pennsylvania,Middletown,Trump,Rally/Speech
+9/29/20,Pennsylvania,Lititz,Pence,Rally/Speech
+9/30/20,Minnesota,Duluth,Trump,Rally/Speech
+10/1/20,Iowa,Council Bluffs,Pence,Rally/Speech
+10/8/20,Nevada,Boulder City,Pence,Rally/Speech
+10/8/20,Arizona,Peoria,Pence,Rally/Speech
+10/10/20,Florida,Orlando,Pence,Rally/Speech
+10/10/20,Florida,The Villages,Pence,Rally/Speech
+10/10/20,N/A,Washington DC,Trump,Speech
+10/12/20,Florida,Sanford,Trump,Rally/Speech
+10/12/20,Ohio,Columbus,Pence,Rally/Speech
+10/13/20,Wisconsin,Waukesha,Pence,Rally/Speech
+10/13/20,Pennsylvania,Johnstown,Trump,Rally/Speech
+10/14/20,Iowa,Des Moines,Trump,Rally/Speech
+10/14/20,Michigan,Grand Rapids,Pence,Rally/Speech
+10/15/20,North Carolina,Greenville,Trump,Rally/Speech
+10/15/20,Florida,Miami,Trump,Town Hall
+10/15/20,Florida,Miami,Pence,Rally/Speech
+10/15/20,Florida,Miami,Pence,Speech
+10/16/20,Florida,Ocala,Trump,Rally/Speech
+10/16/20,Florida,Fort Myers,Trump,Speech
+10/16/20,Georgia,Macon,Trump,Rally/Speech
+10/16/20,North Carolina,Selma,Pence,Rally/Speech
+10/17/20,Pennsylvania,Reading,Pence,Rally/Speech
+10/17/20,Michigan,Muskegon,Trump,Speech
+10/17/20,Wisconsin,Janesville,Trump,Rally/Speech
+10/18/20,Nevada,Carson City,Trump,Rally/Speech
+10/19/20,Arizona,Prescott,Trump,Rally/Speech
+10/19/20,Arizona,Tucson,Trump,Rally/Speech
+10/19/20,Maine,Hermon,Pence,Rally/Speech
+10/19/20,Pennsylvania,New Cumberland,Pence,Rally/Speech
+10/20/20,Pennsylvania,Erie,Trump,Rally/Speech
+10/21/20,North Carolina,Gastonia,Trump,Rally/Speech
+10/21/20,New Hampshire,Portsmouth,Pence,Rally/Speech
+10/21/20,Ohio,Cincinatti,Pence,Rally/Speech
+10/22/20,Michigan,Waterford Township,Pence,Rally/Speech
+10/22/20,Indiana,Fort Wayne,Pence,Rally/Speech
+10/23/20,Florida,The Villages,Trump,Rally/Speech
+10/23/20,Florida,Pensacola,Trump,Rally/Speech
+10/23/20,Ohio,Swanton,Pence,Rally/Speech
+10/23/20,Pennsylvania,West Mifflin,Pence,Rally/Speech
+10/24/20,Florida,Lakeland,Pence,Rally/Speech
+10/24/20,Florida,Tallahassee,Pence,Rally/Speech
+10/24/20,North Carolina,Lumberton,Trump,Rally/Speech
+10/24/20,Ohio,Circleville,Trump,Rally/Speech
+10/24/20,Wisconsin,Waukesha,Trump,Rally/Speech
+10/25/20,New Hampshire,Londonderry,Trump,Rally/Speech
+10/25/20,North Carolina,Kinston,Pence,Rally/Speech
+10/25/20,Maine,Levant,Trump,Speech
+10/26/20,Pennsylvania,Lititz,Trump,Rally/Speech
+10/26/20,Minnesota,Hibbing,Pence,Rally/Speech
+10/27/20,Michigan,Lansing,Trump,Rally/Speech
+10/27/20,Wisconsin,West Salem,Trump,Rally/Speech
+10/27/20,Nebraska,Omaha,Trump,Rally/Speech
+10/28/20,Arizona,Bullhead City,Trump,Rally/Speech
+10/28/20,Arizona,Phoenix,Trump,Rally/Speech
+10/28/20,Wisconsin,Mosinee,Pence,Rally/Speech
+10/28/20,Michigan,Flint,Pence,Rally/Speech
+10/29/20,Iowa,Des Moines,Pence,Rally/Speech
+10/29/20,Nevada,Reno,Pence,Rally/Speech
+10/29/20,North Carolina,Fayetteville,Trump,Rally/Speech
+10/29/20,Florida,Tampa,Trump,Rally/Speech
+10/30/20,Michigan,Waterford Township,Trump,Rally/Speech
+10/30/20,Wisconsin,Green Bay,Trump,Rally/Speech
+10/30/20,Minnesota,Rochester,Trump,Speech
+10/30/20,Arizona,Flagstaff,Pence,Rally/Speech
+10/30/20,Arizona,Tucson,Pence,Rally/Speech
+10/31/20,Pennsylvania,Bucks County,Trump,Rally/Speech
+10/31/20,Pennsylvania,Reading,Trump,Rally/Speech
+10/31/20,Pennsylvania,Butler,Trump,Rally/Speech
+10/31/20,Pennsylvania,Montoursville,Trump,Rally/Speech
+10/31/20,North Carolina,Elm City,Pence,Rally/Speech
+10/31/20,North Carolina,Elizabeth City,Pence,Rally/Speech
+11/1/20,Michigan,Washington,Trump,Rally/Speech
+11/1/20,Iowa,Dubuque,Trump,Rally/Speech
+11/1/20,North Carolina,Hickory,Trump,Rally/Speech
+11/1/20,Georgia,Rome,Trump,Rally/Speech
+11/1/20,Florida,Opa-locka,Trump,Rally/Speech
+11/2/20,North Carolina,Fayetteville,Trump,Rally/Speech
+11/2/20,Pennsylvania,Avoca,Trump,Rally/Speech
+11/2/20,Michigan,Traverse City,Trump/Pence,Rally/Speech
+11/2/20,Wisconsin,Kenosha,Trump,Rally/Speech
+11/2/20,Michigan,Grand Rapids,Trump/Pence,Rally/Speech
+11/2/20,Pennsylvania,Latrobe,Pence,Rally/Speech
+11/2/20,Pennsylvania,Erie,Pence,Rally/Speech
+7/29/16,Pennsylvania,Philadelphia,Clinton / Kaine,Rally/Speech
+7/29/16,Pennsylvania,Harrisburgh,Clinton / Kaine,Rally/Speech
+7/29/16,Pennsylvania,Hatfield,Clinton / Kaine,Rally/Speech
+7/30/16,Pennsylvania,Johnstown,Clinton / Kaine,Rally/Speech
+7/30/16,Pennsylvania,Pittsburgh,Clinton / Kaine,Rally/Speech
+7/30/16,Ohio,Youngstown,Clinton / Kaine,Rally/Speech
+7/31/16,Ohio,Cleveland,Clinton / Kaine,Rally/Speech
+7/31/16,Ohio,Columbus,Clinton / Kaine,Rally/Speech
+8/1/16,Nebraska,Omaha,Clinton,Rally/Speech
+8/1/16,Virginia,Richmond,Kaine,Rally/Speech
+8/2/16,Florida,Daytona Beach,Kaine,Rally/Speech
+8/3/16,North Carolina,Greensboro,Kaine,Rally/Speech
+8/3/16,North Carolina,High Point,Kaine,Rally/Speech
+8/3/16,Colorado,Commerce City,Clinton,Rally/Speech
+8/4/16,Nevada,Las Vegas,Clinton,Rally/Speech
+8/5/16,Michigan,Grand Rapids,Kaine,Rally/Speech
+8/5/16,Wisconsin,Milwaukee,Kaine,Rally/Speech
+8/8/16,Florida,St. Petersburg,Clinton,Rally/Speech
+8/8/16,Florida,Kissimmee,Clinton,Rally/Speech
+8/9/16,Florida,Miami,Clinton,Other
+8/10/16,Iowa,Des Moines,Clinton,Rally/Speech
+8/11/16,Michigan,Detroit,Clinton,Rally/Speech
+8/13/16,New Hampshire,Manchester,Kaine,Rally/Speech
+8/15/16,North Carolina,Asheville,Kaine,Rally/Speech
+8/15/16,Pennsylvania,Scranton,Clinton,Rally/Speech
+8/16/16,Pennsylvania,Philadelphia,Clinton,Rally/other
+8/16/16,North Carolina,Fayetteville,Kaine,Rally/Speech
+8/17/16,Ohio,Cleveland,Clinton,Rally/Speech
+8/17/16,Iowa,Cedar Rapids,Kaine,Rally/Speech
+8/22/16,Nevada,Las Vegas,Kaine,Rally/Speech
+8/25/16,Nevada,Reno,Clinton,Rally/Speech
+8/26/16,Florida,Tallahassee,Kaine,Other
+8/27/16,Florida,Pembroke Pines,Kaine,Rally/Speech
+8/30/16,Pennsylvania,Erie,Kaine,Rally/Speech
+8/30/16,Pennsylvania,Lancaster,Kaine,Rally/Speech
+8/31/16,Pennsylvania,Bethlehem,Kaine,Rally/Speech
+9/5/16,Ohio,Cleveland,Clinton / Kaine,Speech
+9/5/16,Illinois,Hampton,Clinton,Speech
+9/5/16,Pennsylvania,Pittsburgh,Kaine,Rally/Speech
+9/6/16,Florida,Tampa,Clinton,Rally/Speech
+9/6/16,North Carolina,Wilmington,Kaine,Rally/Speech
+9/8/16,North Carolina,Charlotte,Clinton,Rally/Speech
+9/9/16,Virginia,Norfolk,Kaine,Rally/Speech
+9/12/16,Ohio,Dayton,Kaine,Rally/Speech
+9/13/16,Michigan,Ann Arbor,Kaine,Rally/Speech
+9/15/16,North Carolina,Greensboro,Clinton,Rally/Speech
+9/15/16,New Hampshire,Portsmouth,Kaine,Other
+9/15/16,New Hampshire,Exeter,Kaine,Rally/Speech
+9/19/16,Pennsylvania,Philadelphia,Clinton,Rally/Speech
+9/19/16,Iowa,Ames,Kaine,Rally/Speech
+9/21/16,Florida,Orlando,Clinton,Rally/Speech
+9/22/16,Nevada,Reno,Kaine,Rally/Speech
+9/24/16,Virginia,Providence Forge,Kaine,Other
+9/25/16,Florida,Miami,Kaine,Rally/Speech
+9/26/16,Florida,Lakeland,Kaine,Rally/Speech
+9/26/16,Florida,Orlando,Kaine,Other
+9/27/16,North Carolina,Raleigh,Clinton,Rally/Speech
+9/28/16,New Hampshire,Durham,Clinton,Rally/Speech
+9/29/16,Iowa,Des Moines,Clinton,Rally/Speech
+9/30/16,Florida,Fort Pierce,Clinton,Rally/Speech
+9/30/16,Florida,Coral Springs,Clinton,Rally/Speech
+10/2/16,North Carolina,Charlotte,Clinton,Speech
+10/3/16,Ohio,Toledo,Clinton,Rally/Speech
+10/3/16,Ohio,Akron,Clinton,Other
+10/4/16,Pennsylvania,Haverford,Clinton,Town Hall
+10/4/16,Pennsylvania,Harrisburg,Clinton,Other
+10/5/16,Pennsylvania,Philadelphia,Kaine,Rally/Speech
+10/6/16,Pennsylvania,Pittsburgh,Kaine,Rally/Speech
+10/6/16,Nevada,Las Vegas,Kaine,Other
+10/7/16,Nevada,Henderson,Kaine,Speech
+10/10/16,Michigan,Detroit,Clinton,Rally/Speech
+10/10/16,Ohio,Columbus,Clinton,Rally/Speech
+10/10/16,Colorado,Denver,Kaine,Other
+10/11/16,Florida,Miami,Clinton,Rally/Speech
+10/12/16,Colorado,Pueblo,Clinton,Rally/Speech
+10/12/16,Nevada,Las Vegas,Clinton,Rally/Speech
+10/12/16,North Carolina,Davidson,Kaine,Rally/Organizing Event
+10/15/16,Florida,Miami,Kaine,Other
+10/16/16,Florida,Miami,Kaine,Speech
+10/16/16,Florida,Palm Beach County,Kaine,Speech
+10/18/16,Michigan,Detroit,Kaine,Rally/Other
+10/19/16,Ohio,Upper Arlington,Kaine,Rally/Speech
+10/19/16,Ohio,Springfield,Kaine,Rally/Speech
+10/19/16,North Carolina,Asheville,Kaine,Rally/Speech
+10/20/16,North Carolina,Charlotte,Kaine,Rally/Speech
+10/20/16,North Carolina,Durham,Kaine,Rally/Speech
+10/21/16,Ohio,Cleveland,Clinton,Rally/Speech
+10/21/16,Pennsylvania,State College,Kaine,Rally/Speech
+10/22/16,Pennsylvania,Pittsburgh,Clinton / Kaine,Rally/Speech
+10/22/16,Pennsylvania,Philadelphia,Clinton / Kaine,Rally/Speech
+10/23/16,North Carolina,Durham,Clinton,Speech
+10/23/16,North Carolina,Raleigh,Clinton,Rally/Speech
+10/23/16,North Carolina,Charlotte,Clinton,Rally/Speech
+10/23/16,Florida,Gainesville,Kaine,Rally/Speech
+10/23/16,Florida,Orlando,Kaine,Rally/Speech
+10/24/16,New Hampshire,Manchester,Clinton,Rally/Speech
+10/24/16,Florida,Miami,Kaine,Rally/Speech
+10/24/16,Florida,West Palm Beach,Kaine,Rally/Speech
+10/25/16,Florida,Coconut Creek,Clinton,Rally/Speech
+10/26/16,Florida,Lake Worth,Clinton,Rally/Speech
+10/26/16,Florida,Tampa,Clinton,Rally/Speech
+10/26/16,Pennsylvania,Newtown,Kaine,Rally/Speech
+10/26/16,Pennsylvania,Allentown,Kaine,Rally/Speech
+10/27/16,North Carolina,Winston-Salem,Clinton,Rally/Speech
+10/27/16,Ohio,Lorain,Kaine,Rally/Speech
+10/27/16,Ohio,Gambier,Kaine,Rally/Speech
+10/28/16,Iowa,Cedar Rapids,Clinton,Rally/Speech
+10/28/16,Iowa,Des Moines,Clinton,Rally/Speech
+10/28/16,Florida,Tallahassee,Kaine,Rally/Speech
+10/29/16,Florida,Daytona Beach,Clinton,Rally/Speech
+10/29/16,Florida,Miami,Clinton,Other
+10/30/16,Florida,Fort Lauderdale,Clinton,Speech
+10/30/16,Florida,Wilton Manors,Clinton,Rally/Speech
+10/30/16,Michigan,Taylor,Kaine,Rally/Speech
+10/31/16,Ohio,Kent,Clinton,Rally/Speech
+10/31/16,Ohio,Cincinnati,Clinton,Rally/Speech
+10/31/16,North Carolina,Jacksonville,Kaine,Rally/Speech
+10/31/16,North Carolina,Sanford,Kaine,Rally/Speech
+11/1/16,Florida,Dade City,Clinton,Rally/Speech
+11/1/16,Florida,Sanford,Clinton,Rally/Speech
+11/1/16,Florida,Fort Lauderdale,Clinton,Rally/Speech
+11/1/16,Wisconsin,Appleton,Kaine,Rally/Speech
+11/1/16,Wisconsin,Madison,Kaine,Rally/Speech
+11/2/16,Nevada,Las Vegas,Clinton,Rally/Speech
+11/2/16,Arizona,Tempe,Clinton,Rally/Speech
+11/2/16,Iowa,Dubuque,Kaine,Rally/Speech
+11/3/16,North Carolina,Winterville,Clinton,Rally/Speech
+11/3/16,North Carolina,Raleigh,Clinton,Rally/Speech
+11/3/16,Arizona,Phoenix,Kaine,Rally/Speech
+11/3/16,Arizona,Tuscon,Kaine,Rally/Speech
+11/4/16,Pennsylvania,Pittsburgh,Clinton,Rally/Speech
+11/4/16,Michigan,Detroit,Clinton,Rally/Speech
+11/4/16,Ohio,Cleveland,Clinton,Rally/Speech
+11/4/16,Florida,Melbourne,Kaine,Rally/Speech
+11/5/16,Florida,Pembroke Pines,Clinton,Rally/Speech
+11/5/16,Pennsylvania,Philadelphia,Clinton,Other
+11/5/16,Florida,Fort Myers,Kaine,Rally/Speech
+11/5/16,Florida,St. Petersburg,Kaine,Other
+11/6/16,Pennsylvania,Philadelphia,Clinton,Speech
+11/6/16,Ohio,Cleveland,Clinton,Rally/Speech
+11/6/16,New Hampshire,Manchester,Clinton,Rally/Speech
+11/6/16,Wisconsin,Green Bay,Kaine,Rally/Speech
+11/6/16,Wisconsin,La Crosse,Kaine,Other/Speech
+11/7/16,Pennsylvania,Oakland,Clinton,Rally/Speech
+11/7/16,Michigan,Allendale,Clinton,Rally/Speech
+11/7/16,Pennsylvania,Philadelphia,Clinton,Rally/Speech
+11/7/16,North Carolina,Raleigh,Clinton,Rally/Speech
+11/7/16,North Carolina,Charlotte,Kaine,Rally/Speech
+11/7/16,North Carolina,Wilmington,Kaine,Rally/Speech
+11/7/16,Virginia,Fairfax,Kaine,Rally/Speech
+11/7/16,Virginia,Richmond,Kaine,Rally/Speech
+7/25/16,Virginia,Roanoke,Trump / Pence,Town Hall
+7/25/16,North Carolina,Winston-Salem,Trump / Pence,Rally/Speech
+7/27/16,Florida,Doral,Trump,Speech/Press Conference
+7/27/16,Pennsylvania,Scranton,Trump / Pence,Rally/Speech
+7/27/16,Wisconsin,Waukesha,Pence,Rally/Speech
+7/27/16,Ohio,Toledo,Trump,Rally/Speech
+7/28/16,Michigan,Grand Rapids,Pence,Rally/Speech
+7/28/16,Michigan,Novi,Pence,Rally/Speech
+7/28/16,Iowa,Cedar Rapids,Trump,Rally/Speech
+7/28/16,Iowa,Davenport,Trump,Rally/Speech
+7/29/16,Ohio,Lima,Pence,Rally/Speech
+7/29/16,Colorado,Colorado Springs,Trump,Rally/Speech
+7/29/16,Colorado,Denver,Trump,Rally/Speech
+8/1/16,Nevada,Carson City,Pence,Rally/Speech
+8/1/16,Nevada,Reno,Pence,Rally/Speech
+8/1/16,Pennsylvania,Harrisburgh,Trump,Rally/Speech
+8/1/16,Ohio,Columbus,Trump,Rally/Speech
+8/2/16,Virginia,Ashburn,Trump,Rally/Speech
+8/2/16,Arizona,Tuscon,Pence,Rally/Speech
+8/2/16,Arizona,Phoenix,Pence,Rally/Speech
+8/3/16,Colorado,Denver,Pence,Rally/Speech
+8/3/16,Colorado,Colorado Springs,Pence,Rally/Speech
+8/3/16,Florida,Jacksonville,Trump,Rally/Speech
+8/3/16,Florida,Daytona Beach,Trump,Rally/Speech
+8/4/16,Maine,Portland,Trump,Rally/Speech
+8/4/16,Virginia,Virginia Beach,Pence,Rally/Speech
+8/4/16,Virginia,Norfolk,Pence,Rally/Speech
+8/5/16,Iowa,Des Moines,Trump / Pence,Rally/Speech
+8/5/16,Wisconsin,Green Bay,Trump / Pence,Rally/Speech
+8/6/16,New Hampshire,Windham,Trump,Rally/Speech
+8/8/16,Michigan,Detroit,Trump / Pence,Speech
+8/9/16,North Carolina,Wilmington,Trump,Rally/Speech
+8/9/16,North Carolina,Fayetteville,Trump,Rally/Speech
+8/9/16,Pennsylvania,Lancaster,Pence,Rally/Speech
+8/9/16,Pennsylvania,Pittsburgh,Pence,Rally/Speech
+8/10/16,Virginia,Abingdon,Trump,Rally/Speech
+8/10/16,Florida,Fort Lauderdale,Trump,Rally/Speech
+8/10/16,Ohio,Dayton,Pence,Rally/Speech
+8/10/16,Ohio,Cambridge,Pence,Rally/Speech
+8/11/16,Florida,Kissimmee,Trump,Rally/Speech
+8/11/16,Wisconsin,La Crosse,Pence,Rally/Speech
+8/11/16,Wisconsin,Milwaukee,Pence,Rally/Speech
+8/12/16,Pennsylvania,Erie,Trump,Rally/Speech
+8/12/16,Pennsylvania,Altoona,Trump,Rally/Speech
+8/13/16,Connecticut,Fairfield,Trump,Rally/Speech
+8/15/16,Ohio,Youngstown,Trump / Pence,Rally/Speech
+8/16/16,Wisconsin,West Bend,Trump,Rally/Speech
+8/17/16,Nevada,Las Vegas,Pence,Rally/Speech
+8/18/16,North Carolina,Charlotte,Trump,Rally/Speech
+8/18/16,New Hampshire,Manchester,Pence,Rally/Speech
+8/19/16,Michigan,Dimondale,Trump,Rally/Speech
+8/20/16,Virginia,Fredericksburg,Trump,Rally/Speech
+8/22/16,Ohio,Akron,Trump,Rally/Speech
+8/22/16,Iowa,Cedar Rapids,Pence,Rally/Speech
+8/23/16,Texas,Austin,Trump,Rally/Speech
+8/23/16,Pennsylvania,King of Prussia,Pence,Facility Tour
+8/23/16,Pennsylvania,Pipersville,Pence,Rally/Speech
+8/24/16,Mississippi,Jackson,Trump,Rally/Speech
+8/24/16,Florida,Tampa,Trump,Rally/Speech
+8/24/16,North Carolina,Charlotte,Pence,Rally/Speech
+8/24/16,North Carolina,Wilmington,Pence,Rally/Speech
+8/25/16,New Hampshire,Manchester,Trump,Rally/Speech
+8/27/16,Iowa,Des Moines,Trump,Speech
+8/27/16,Virginia,Purcellville,Pence,Rally/Speech
+8/29/16,Georgia,Perry,Pence,Town hall
+8/29/16,Georgia,Atlanta,Pence,Rally/Speech
+8/30/16,Washington,Everett,Trump,Rally/Speech
+8/30/16,Georgia,Dalton,Pence,Town hall
+8/30/16,North Carolina,Winston-Salem,Pence,Rally/Speech
+8/31/16,Arizona,Phoenix,Trump,Rally/Speech
+8/31/16,Florida,Sarasota,Pence,Rally/Town hall
+9/1/16,Ohio,Wilmington,Trump,Rally/Speech
+9/3/16,Michigan,Detroit,Trump,Speech
+9/5/16,Ohio,Canfield,Trump / Pence,Canfield County Fair / Speech
+9/6/16,Virginia,Virginia Beach,Trump,Rally/Speech
+9/6/16,North Carolina,Greenville,Trump,Rally/Speech
+9/6/16,Missouri,Springfield,Pence,Rally/Speech
+9/6/16,Missouri,Chesterfield,Pence,Rally/Speech
+9/8/16,Ohio,Cleveland,Trump,Speech
+9/8/16,California,Simi Valley,Pence,Rally/Speech
+9/9/16,Florida,Pensacola,Trump,Rally/Speech
+9/10/16,Virginia,Paris,Pence,Speech to Liberty Farm Festival
+9/12/16,North Carolina,Asheville,Trump,Rally/Speech
+9/13/16,Iowa,Des Moines,Trump,Rally/Speech
+9/13/16,Pennsylvania,Aston,Trump,Speech
+9/14/16,Ohio,Canton,Trump,Rally/Speech
+9/14/16,Pennsylvania,Scranton,Pence,Rally/Speech
+9/15/16,New Hampshire,Laconia,Trump,Rally/Speech
+9/16/16,Florida,Miami,Trump,Rally/Speech
+9/17/16,Colorado,Colorado Springs,Trump,Rally/Speech
+9/17/16,Florida,The Villages,Pence,Rally/Speech
+9/18/16,Florida,Jacksonville,Pence,Speech to First Baptist Church of Jacksonville
+9/19/16,Florida,Estero,Trump,Rally/Speech
+9/19/16,Iowa,Mason City,Pence,Town Hall
+9/19/16,Iowa,Dubuque,Pence,Rally/Speech
+9/20/16,North Carolina,High Point,Trump,Rally/Speech
+9/20/16,North Carolina,Kenansville,Trump,Rally/Speech
+9/20/16,Virginia,Williamsburg,Pence,Rally/Speech
+9/21/16,Ohio,Cleveland Heights,Trump / Pence,Speech
+9/21/16,Ohio,Toledo,Trump / Pence,Rally/Speech
+9/22/16,Pennsylvania,Chester Township,Trump,Rally/Speech
+9/22/16,Colorado,Colorado Springs,Pence,Town Hall
+9/22/16,Arizona,Mesa,Pence,Speech
+9/24/16,Virginia,Roanoke,Trump,Rally/Speech
+9/26/16,New Hampshire,Milford,Pence,Rally/Speech
+9/27/16,Florida,Melbourne,Trump,Rally/Speech
+9/28/16,Iowa,Council Bluffs,Trump,Rally/Speech
+9/28/16,Wisconsin,Waukesha,Trump,Rally/Speech
+9/28/16,Ohio,Leetonia,Pence,Rally/Speech
+9/29/16,New Hampshire,Bedford,Trump,Rally/Speech
+9/29/16,Pennsylvania,York,Pence,Rally/Speech
+9/30/16,Michigan,Novi,Trump,Rally/Speech
+9/30/16,Indiana,Fort Wayne,Pence,Rally/Speech
+10/1/16,Pennsylvania,Manheim,Trump,Rally/Speech
+10/3/16,Colorado,Pueblo,Trump,Rally/Speech
+10/3/16,Colorado,Loveland,Trump,Rally/Speech
+10/3/16,Virginia,Ashland,Pence,Rally/Speech
+10/4/16,Arizona,Prescott Valley,Trump,Rally/Speech
+10/5/16,Nevada,Henderson,Trump,Rally/Speech
+10/5/16,Nevada,Reno,Trump,Rally/Speech
+10/5/16,Virginia,Harrisonburg,Pence,Rally/Speech
+10/5/16,Pennsylvania,Grantville,Pence,Rally/Speech
+10/6/16,New Hampshire,Sandown,Trump,Town Hall
+10/6/16,Pennsylvania,Gettysburg,Pence,Rally/Speech
+10/6/16,Pennsylvania,Johnstown,Pence,Rally/Speech
+10/7/16,Ohio,Strongsville,Pence,Rally/Speech
+10/7/16,Ohio,Rossford,Pence,Rally/Speech
+10/10/16,Pennsylvania,Ambridge,Trump,Rally/Speech
+10/10/16,Pennsylvania,Wilkes-Barre,Trump,Rally/Speech
+10/10/16,North Carolina,Charlotte,Pence,Town Hall
+10/10/16,North Carolina,Fletcher,Pence,Rally/Speech
+10/11/16,Florida,Panama City,Trump,Rally/Speech
+10/11/16,Iowa,Newton,Pence,Town Hall
+10/12/16,Florida,Ocala,Trump,Rally/Speech
+10/12/16,Florida,Lakeland,Trump,Rally/Speech
+10/12/16,Virginia,Lynchburg,Pence,Speech
+10/12/16,Virginia,Salem,Pence,Town Hall
+10/12/16,North Carolina,Raleigh,Pence,Rally/Speech
+10/13/16,Florida,West Palm Beach,Trump,Rally/Speech
+10/13/16,Ohio,Columbus,Trump,Rally/Speech
+10/13/16,Ohio,Cincinnati,Trump,Rally/Speech
+10/14/16,North Carolina,Greensboro,Trump,Rally/Speech
+10/14/16,North Carolina,Charlotte,Trump,Rally/Speech
+10/14/16,Florida,Pensacola,Pence,Rally/Speech
+10/15/16,New Hampshire,Portsmouth,Trump,Rally/Speech
+10/15/16,Maine,Bangor,Trump,Rally/Speech
+10/17/16,Wisconsin,Green Bay,Trump,Rally/Speech
+10/17/16,Ohio,Mason,Pence,Rally/Speech
+10/17/16,Ohio,Columbus,Pence,Rally/Speech
+10/18/16,Colorado,Colorado Springs,Trump,Rally/Speech
+10/18/16,Colorado,Grand Junction,Trump,Rally/Speech
+10/18/16,North Carolina,Wilmington,Pence,Rally/Speech
+10/18/16,North Carolina,Fayetteville,Pence,Rally/Speech
+10/19/16,Colorado,Durango,Pence,Rally/Speech
+10/20/16,Ohio,Delaware,Trump,Rally/Speech
+10/20/16,Nevada,Reno,Pence,Rally/Speech
+10/20/16,New Mexico,Albuquerque,Pence,Rally/Speech
+10/21/16,North Carolina,Fletcher,Trump,Rally/Speech
+10/21/16,Pennsylvania,Johnstown,Trump,Rally/Speech
+10/21/16,Pennsylvania,Newtown,Trump,Rally/Speech
+10/21/16,New Hampshire,Nashua,Pence,Rally/Speech
+10/21/16,New Hampshire,Exeter,Pence,Rally/Town hall
+10/22/16,Pennsylvania,Gettysburg,Trump,Speech
+10/22/16,Virginia,Virginia Beach,Trump,Rally/Speech
+10/22/16,Ohio,Cleveland,Trump / Pence,Rally/Speech
+10/22/16,Ohio,Circleville,Pence,Speech
+10/23/16,Florida,Naples,Trump,Rally/Speech
+10/24/16,Florida,St. Augustine,Trump,Rally/Speech
+10/24/16,Florida,Tampa,Trump,Rally/Speech
+10/24/16,North Carolina,Salisbury,Pence,Rally/Speech
+10/24/16,North Carolina,Greensboro,Pence,Rally/Speech
+10/25/16,Florida,Miami,Trump,Speech
+10/25/16,Florida,Sanford,Trump,Rally/Speech
+10/25/16,Florida,Tallahassee,Trump,Rally/Speech
+10/25/16,Ohio,Swanton,Pence,Rally/Speech
+10/25/16,Ohio,Ashland,Pence,Rally/Speech
+10/25/16,Ohio,Marietta,Pence,Rally/Speech
+10/26/16,North Carolina,Charlotte,Trump,Rally/Speech
+10/26/16,North Carolina,Kinston,Trump,Rally/Speech
+10/26/16,Nevada,Reno,Pence,Rally/Speech
+10/26/16,Utah,Salt Lake City,Pence,Rally/Speech
+10/26/16,Colorado,Colorado Springs,Pence,Rally/Speech
+10/27/16,Ohio,Springfield,Trump,Rally/Speech
+10/27/16,Ohio,Toledo,Trump,Rally/Speech
+10/27/16,Ohio,Geneva,Trump,Rally/Speech
+10/27/16,Nebraska,Omaha,Pence,Rally/Speech
+10/27/16,Iowa,Fort Dodge,Pence,Rally/Speech
+10/28/16,New Hampshire,Manchester,Trump,Rally/Speech
+10/28/16,Maine,Lisbon,Trump,Rally/Speech
+10/28/16,Iowa,Cedar Rapids,Trump,Rally/Speech
+10/28/16,Pennsylvania,Bensalem,Pence,Rally/Speech
+10/28/16,North Carolina,Smithfield,Pence,Speech
+10/29/16,Colorado,Golden,Trump,Rally/Speech
+10/29/16,Arizona,Phoenix,Trump,Rally/Speech
+10/29/16,North Carolina,Jacksonville,Pence,Rally/Speech
+10/30/16,Nevada,Las Vegas,Trump,Rally/Speech
+10/30/16,Colorado,Greeley,Trump,Rally/Speech
+10/30/16,New Mexico,Albuquerque,Trump,Rally/Speech
+10/30/16,New Hampshire,Rochester,Pence,Rally/Speech
+10/30/16,Indiana,Jeffersonville,Pence,Rally/Speech
+10/31/16,Michigan,Grand Rapids,Trump,Rally/Speech
+10/31/16,Michigan,Warren,Trump,Rally/Speech
+10/31/16,Florida,Cocoa,Pence,Rally/Speech
+10/31/16,Florida,Maitland,Pence,Rally/Speech
+10/31/16,Florida,Clearwater,Pence,Rally/Speech
+11/1/16,Wisconsin,Eau Claire,Trump,Rally/Speech
+11/1/16,Pennsylvania,Youngwood,Pence,Rally/Speech
+11/2/16,Florida,Miami,Trump,Rally/Speech
+11/2/16,Florida,Orlando,Trump,Rally/Speech
+11/2/16,Florida,Pensacola,Trump,Rally/Speech
+11/2/16,Arizona,Mesa,Pence,Rally/Speech
+11/2/16,New Mexico,Las Cruces,Pence,Rally/Speech
+11/2/16,Colorado,Loveland,Pence,Rally/Speech
+11/3/16,Florida,Jacksonville,Trump,Rally/Speech
+11/3/16,North Carolina,Concord,Trump,Rally/Speech
+11/3/16,North Carolina,Selma,Trump,Rally/Speech
+11/3/16,Iowa,Prole,Pence,Rally/Speech
+11/3/16,Michigan,Portage,Pence,Rally/Speech
+11/3/16,Pennsylvania,Moon Township,Pence,Rally/Speech
+11/4/16,New Hampshire,Atkinson,Trump,Rally/Speech
+11/4/16,Ohio,Wilmington,Trump,Rally/Speech
+11/4/16,Pennsylvania,Hershey,Trump,Rally/Speech
+11/4/16,Michigan,Lansing,Pence,Rally/Speech
+11/4/16,North Carolina,Greenville,Pence,Rally/Speech
+11/4/16,Florida,Miami,Pence,Rally/Speech
+11/5/16,Florida,Tampa,Trump,Rally/Speech
+11/5/16,North Carolina,Wilmington,Trump,Rally/Speech
+11/5/16,Nevada,Reno,Trump,Rally/Speech
+11/5/16,Colorado,Denver,Trump,Rally/Speech
+11/5/16,Michigan,Holland,Pence,Rally/Speech
+11/5/16,Wisconsin,Mukwonago,Pence,Rally/Speech
+11/5/16,Virginia,Fairfax,Pence,Rally/Speech
+11/6/16,Iowa,Sioux City,Trump,Rally/Speech
+11/6/16,Minnesota,Minneapolis,Trump,Rally/Speech
+11/6/16,Michigan,Sterling Heights,Trump,Rally/Speech
+11/6/16,Pennsylvania,Moon Township,Trump,Rally/Speech
+11/6/16,Virginia,Leesburg,Trump,Rally/Speech
+11/6/16,Florida,Panama City Beach,Pence,Rally/Speech
+11/6/16,North Carolina,Hickory,Pence,Rally/Speech
+11/6/16,New Hampshire,Windham,Pence,Rally/Speech
+11/7/16,Florida,Sarasota,Trump,Rally/Speech
+11/7/16,North Carolina,Raleigh,Trump,Rally/Speech
+11/7/16,Pennsylvania,Scranton,Trump,Rally/Speech
+11/7/16,Minnesota,Duluth,Pence,Rally/Speech
+11/7/16,Michigan,Traverse City,Pence,Rally/Speech
+11/7/16,Pennsylvania,Erie,Pence,Rally/Speech
+11/7/16,New Hampshire,Manchester,Trump / Pence,Rally/Speech
+11/7/16,Michigan,Grand Rapids,Trump / Pence,Rally/Speech
