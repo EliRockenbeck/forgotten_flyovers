@@ -600,7 +600,7 @@ function parseCSV(text) {
 let allEvents = [], minDate, maxDate, projection, path;
 let selectedTypes = new Set(["rally"]);
 let currentWindowStart = null;
-let currentWindowDays = 30;
+let currentWindowDays = 90;
 
 function setupFilterPanel() {
   const opts = document.querySelectorAll(".filter-opt");
